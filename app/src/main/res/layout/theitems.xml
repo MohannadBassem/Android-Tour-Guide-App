@@ -3,12 +3,14 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="wrap_content"
+    android:paddingHorizontal="8dp"
+    android:paddingVertical="4dp">
 
     <androidx.cardview.widget.CardView
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        app:cardCornerRadius="3dp"
+        app:cardCornerRadius="12dp"
         app:cardElevation="4dp"
         app:cardUseCompatPadding="true">
 
@@ -20,28 +22,32 @@
             <ImageView
                 android:id="@+id/PlacePhoto"
                 android:layout_width="match_parent"
-                android:layout_height="260dp"
-                android:scaleType="fitXY" />
+                android:layout_height="220dp"
+                android:contentDescription="@string/app_name"
+                android:scaleType="centerCrop" />
 
             <TextView
                 android:id="@+id/PlaceName"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:textSize="30sp"
-                android:textStyle="italic"
-                android:padding="10dp"
-                tools:text="Place Name" />
+                android:paddingHorizontal="16dp"
+                android:paddingTop="14dp"
+                android:textColor="#111827"
+                android:textSize="22sp"
+                android:textStyle="bold"
+                tools:text="Great Pyramid of Giza" />
 
             <TextView
                 android:id="@+id/PlaceDescription"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="20dp"
-                android:drawablePadding="10dp"
-                android:paddingStart="10dp"
-                android:paddingEnd="10dp"
-                android:textSize="20sp"
-                tools:text="Place Description" />
+                android:lineSpacingMultiplier="1.25"
+                android:paddingHorizontal="16dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="16dp"
+                android:textColor="#4B5563"
+                android:textSize="15sp"
+                tools:text="Ancient wonder located on the Giza Plateau." />
 
         </LinearLayout>
     </androidx.cardview.widget.CardView>
